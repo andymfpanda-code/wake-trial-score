@@ -1,0 +1,32 @@
+[
+  {
+    "id": "a",
+    "expected": true,
+    "status": "decoded",
+    "predicted": true
+  },
+  {
+    "id": "b",
+    "expected": true,
+    "status": "timeout",
+    "predicted": null
+  },
+  {
+    "id": "c",
+    "expected": false,
+    "status": "decoded",
+    "predicted": true
+  },
+  {
+    "id": "d",
+    "expected": false,
+    "status": "decoded",
+    "predicted": false
+  },
+  {
+    "id": "e",
+    "expected": false,
+    "status": "error",
+    "predicted": null
+  }
+]
